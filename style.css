@@ -1,0 +1,81 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: black;
+    color: rgb(235, 197, 9);
+    background-image:url(./images/images.jfif);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+
+}
+.main{
+    color: rgb(232, 239, 13);
+    border-color: beige;
+    border: 2;
+    font-style: italic;
+    text-align: center;
+}
+.box1{
+    width: 100px;
+    height: 100px;
+    background-color: aqua;
+    border: 2px solid red;
+    padding: 40px;
+    margin: 40px;
+    display: inline-block;
+}
+.box1{
+    width: 100px;
+    height: 100px;
+    background-color: aqua;
+    background-color: aqua;
+    border: 2px solid red;
+     padding: 40px;
+    margin: 40px;
+    display: inline-block;
+     font-size: 30px;
+     border-radius: 10%;
+     box-shadow: 2px 4px 5px blueviolet ;
+}
+.box2{
+    width: 100px;
+    height: 100px;
+    background-color: aqua;
+    background-color: aqua;
+    border: 2px solid red;
+     padding: 40px;
+    margin: 40px;
+    display: inline-block;
+     font-size: 30px;
+     border-radius: 10%;
+     box-shadow: 2px 4px 5px blueviolet ;
+}
+.box3{
+    width: 100px;
+    height: 100px;
+    background-color: aqua;
+    background-color: aqua;
+    border: 2px solid red;
+     padding: 40px;
+    margin: 40px;
+    display: inline-block;
+    font-size: 30px;
+    border-radius: 10%;
+     box-shadow: 2px 4px 5px blueviolet ;
+}
+.box4{
+    width: 100px;
+    height: 100px;
+    background-color: aqua;
+    background-color: aqua;
+    border: 2px solid red;
+     padding: 40px;
+    margin: 40px;
+    display: inline-block;
+     font-size: 30px;
+     border-radius: 10%;
+     box-shadow: 2px 4px 5px rgb(235, 31, 4) ;
+}
